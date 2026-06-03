@@ -1,0 +1,17 @@
+{
+  "name": "momoclaw-website",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fetch-content": "bash scripts/fetch-content.sh",
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "generate": "pnpm fetch-content && nuxt generate",
+    "preview": "nuxt preview"
+  },
+  "dependencies": {
+    "@nuxt/content": "^3.11.2",
+    "nuxt": "^4.3.1"
+  },
+  "packageManager": "pnpm@10.30.1"
+}
